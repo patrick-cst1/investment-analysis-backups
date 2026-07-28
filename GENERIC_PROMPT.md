@@ -5,11 +5,11 @@ Copy the prompt below into Cursor, Claude Code, ZCode, KiloCode, or another loca
 The two Codex plugin tags from the original prompt are replaced by these workspace references. Use the exact router file, not only the folder name:
 
 ```text
-[@public-equity-investing/skills/public-equity-investing/SKILL.md]
-[@.cursor/rules/spreadsheet-workbook.mdc]
+@public-equity-investing/skills/public-equity-investing/SKILL.md
+@.cursor/rules/spreadsheet-workbook.mdc
 ```
 
-These are local file references for the current workspace; they are not `plugin://` links. The Public Equity Investing router should select the appropriate valuation module and follow its relative references.
+These are local file references for the current workspace; they are not `plugin://` links. The Public Equity Investing router should select the appropriate valuation module and follow its relative references. If an agent does not support `@` file references, read these exact relative paths as ordinary files instead.
 
 ```text
 Read AGENTS.md first.
