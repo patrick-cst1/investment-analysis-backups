@@ -1,0 +1,14 @@
+---
+description: Automatically route Ticket or Ticker prompts to the Public Equity Investing workflow without requiring a plugin tag.
+alwaysApply: true
+---
+
+When the user provides a prompt containing `Ticket:` or `Ticker:` and does not explicitly request a transaction workflow, automatically treat it as a Public Equity Investing task. Do not ask the user to tag a skill.
+
+For a plain prompt such as `Ticket: RELX`, use the bundled Public Equity Investing router and begin the appropriate latest-company research / valuation workflow. If the user asks for valuation without specifying a method, choose the method based on industry, business model, capital structure, accounting, lifecycle, and data availability.
+
+Use Investment Banking only when the prompt explicitly or clearly requests M&A, LBO, merger/accretion-dilution, fairness committee, ECM, DCM, restructuring, board transaction materials, or deal advisory work.
+
+Read `AGENTS.md` and then the relevant router and specialist skill files. Do not require `@public-equity-investing` or `@investment-banking` tags for routing.
+
+If the user gives only a ticker, make reasonable defaults and start the work. Ask a question only when missing information would materially change the lead workflow, required source evidence, or deliverable.
