@@ -2,10 +2,19 @@
 
 Copy the prompt below into Cursor, Claude Code, ZCode, KiloCode, or another local coding agent after opening this repository as its workspace. Change only `Company` and `Ticker`.
 
+The two Codex plugin tags from the original prompt are replaced by these workspace references. Use the exact router file, not only the folder name:
+
+```text
+[@public-equity-investing/skills/public-equity-investing/SKILL.md]
+[@.cursor/rules/spreadsheet-workbook.mdc]
+```
+
+These are local file references for the current workspace; they are not `plugin://` links. The Public Equity Investing router should select the appropriate valuation module and follow its relative references.
+
 ```text
 Read AGENTS.md first.
 
-Use the bundled Public Equity Investing router and skills under:
+Use the local Public Equity Investing router referenced above and the skills under:
 public-equity-investing/skills/
 
 Use only Public Equity Investing for this task. Do not use Investment Banking unless I explicitly request M&A, LBO, merger, fairness committee, ECM/DCM, restructuring, board transaction, or deal-advisory work.
@@ -15,7 +24,7 @@ Ticker: [TICKER]
 
 幫我對以上上市公司做一個最新 Absolute Valuation。
 
-使用 public-equity-investing router 選擇並執行最合適嘅 public-equity valuation workflow。先讀 router，再按需要讀取最窄嘅 specialist module 及其 references。估值方法應按公司所屬行業、商業模式、資本結構、會計特性、企業生命週期及資料可得性自行判斷，可包括 DCF、FCFE、DDM、NAV、SOTP、residual-income 或其他合適嘅 absolute valuation framework。不得機械套用一般 industrial-company DCF。
+使用上述 local public-equity-investing router 選擇並執行最合適嘅 public-equity valuation workflow。先讀 router，再按需要讀取最窄嘅 specialist module 及其 references。估值方法應按公司所屬行業、商業模式、資本結構、會計特性、企業生命週期及資料可得性自行判斷，可包括 DCF、FCFE、DDM、NAV、SOTP、residual-income 或其他合適嘅 absolute valuation framework。不得機械套用一般 industrial-company DCF。
 
 如主要方法係 DCF，請同時完成 Reverse DCF，分析 current price 所隱含嘅 operating 及 valuation expectations。Reverse DCF 只可用作分析市場定價，不得用作校準 Standalone Base fair value。
 

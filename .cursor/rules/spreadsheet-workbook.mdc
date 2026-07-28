@@ -1,0 +1,6 @@
+---
+description: Create and QA editable formula-driven Excel valuation workbooks using local tooling.
+alwaysApply: false
+---
+
+For spreadsheet deliverables, use available local tooling such as Python/openpyxl or another workbook-capable tool. Produce an editable, formula-driven, source-traceable, recalculable Excel workbook. Preserve source labels, show assumptions clearly, include checks and sensitivities, and inspect the saved workbook before delivery. Do not claim to have used a Codex-only `@Spreadsheets` plugin.
