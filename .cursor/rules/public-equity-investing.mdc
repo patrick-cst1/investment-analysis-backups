@@ -1,0 +1,26 @@
+---
+description: Route listed-company research and absolute valuation through the bundled Public Equity Investing skills.
+alwaysApply: false
+---
+
+Read `AGENTS.md` first. For listed-company investment analysis, use only the Public Equity Investing skill family unless the user explicitly requests an Investment Banking transaction workflow.
+
+Read the router first:
+
+`public-equity-investing/skills/public-equity-investing/SKILL.md`
+
+For valuation, select the narrowest lead specialist:
+
+- `comps-valuation/SKILL.md` for trading comps and peer multiples.
+- `dcf-model-builder/SKILL.md` for DCF, FCFF/FCFE, WACC, terminal value, EV-to-equity bridge, and price targets.
+- `three-statement-model-builder/SKILL.md` for integrated operating forecasts.
+- `scenario-sensitivity-generator/SKILL.md` for scenarios, sensitivities, backsolves, and decision triggers.
+- `financials-normalizer/SKILL.md` for messy financials, KPIs, and model-ready schedules.
+- `model-audit-tieout/SKILL.md` for formula, source, workbook, and tie-out QA.
+- `initiating-coverage/SKILL.md` for an initiation-style report.
+
+Use the relevant references linked by the selected skill. Keep one lead workflow accountable; use other modules only as support. Do not answer from the router alone when a focused owner exists.
+
+For workbook delivery, use local spreadsheet tooling such as Python/openpyxl or another available workbook tool. The workbook must be formula-driven, editable, source-traceable, recalculable, and QA-checked. Do not claim to have used a Codex-only `@Spreadsheets` plugin.
+
+Always distinguish confirmed facts, source-labeled inputs, derived calculations, assumptions, and analyst judgment. Explain what the current price implies, the variant estimate path, the main upside driver, the first downside break, sensitivities, missing evidence, and what would change the conclusion.

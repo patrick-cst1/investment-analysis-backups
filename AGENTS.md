@@ -2,6 +2,12 @@
 
 These instructions adapt the bundled Public Equity Investing and Investment Banking skill packs for general coding agents such as Claude Code, ZCode, and KiloCode.
 
+## Cursor / local-agent loading
+
+When this repository is opened as the workspace, read this file first. For a Public Equity Investing task, read `public-equity-investing/skills/public-equity-investing/SKILL.md` before selecting a specialist, then read only the required specialist and referenced files. Do not treat the `plugin://` links used by Codex as valid local-agent instructions.
+
+For a ready-to-use Absolute Valuation prompt, use `CURSOR_PROMPT.md`. Replace only the `Ticker` and `Company` fields unless the user asks for a different scope.
+
 ## Route by work type
 
 - Use Public Equity Investing for listed-company investment decisions: stock thesis, target price, DCF, trading comps, earnings, catalysts, long/short, portfolio risk, and what is priced in.
