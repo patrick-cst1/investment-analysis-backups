@@ -4,7 +4,7 @@ These instructions adapt the bundled Public Equity Investing and Investment Bank
 
 ## Cursor / local-agent loading
 
-When this repository is opened as the workspace, read this file first. For a Public Equity Investing task, read `public-equity-investing/skills/public-equity-investing/SKILL.md` before selecting a specialist, then read only the required specialist and referenced files. Do not treat the `plugin://` links used by Codex as valid local-agent instructions.
+When this repository is opened as the workspace, read this file and `ROUTER_START_HERE.md` first. For a Public Equity Investing task, read `public-equity-investing/skills/public-equity-investing/SKILL.md` before selecting a specialist, then read only the required specialist and referenced files. Do not treat the `plugin://` links used by Codex as valid local-agent instructions.
 
 For a ready-to-use cross-agent Absolute Valuation prompt, use `GENERIC_PROMPT.md`. Replace only the `Ticker` and `Company` fields unless the user asks for a different scope.
 
@@ -48,6 +48,22 @@ For a ready-to-use cross-agent Absolute Valuation prompt, use `GENERIC_PROMPT.md
 ## Source routing
 
 For US filings, prefer SEC filings. For ordinary exploration, use a search route first; for material or valuation-critical claims, read the official source body. If source content was found but not verified, label it explicitly.
+
+## Search / extraction routing for financial analysis and valuation
+
+When external search or extraction is needed:
+
+1. For US company 10-K, 10-Q, 8-K, proxy, and other filings, prefer SEC Edgar MCP.
+2. For ordinary exploratory queries, use SearXNG MCP first with 1–3 short queries to identify candidate sources.
+3. For important, current, or valuation-critical claims, use SearXNG to identify an official candidate URL, then use Firecrawl MCP to read the正文.
+4. If SearXNG returns no results, times out, or performs poorly twice, try a shorter English query, an official-site query, or another variant; if it still fails, try Firecrawl search first.
+5. If both routes fail, use built-in web search or browser and state the limitation.
+6. Never conclude from a search snippet alone. If the正文 was not read, label the source `Source found but content not verified`.
+7. Prefer this evidence order: regulatory / exchange filing → audited report → interim filing → company IR / formal guidance → regulator / trade body → reputable market source → transcript / media / aggregator.
+8. For non-US companies, use company IR or an official exchange source first.
+9. Cache and reuse the same query / URL, and extract only the necessary pages.
+
+If the active agent does not have SEC Edgar MCP, SearXNG MCP, or Firecrawl MCP, it must use the strongest available alternative, preserve source provenance, and disclose the missing tool or source limitation. It must not imply that an unavailable MCP was used.
 
 ## Backup contents
 

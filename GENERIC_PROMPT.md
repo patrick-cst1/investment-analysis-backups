@@ -2,17 +2,18 @@
 
 Copy the prompt below into Cursor, Claude Code, ZCode, KiloCode, or another local coding agent after opening this repository as its workspace. Change only `Company` and `Ticker`.
 
-The two Codex plugin tags from the original prompt are replaced by these workspace references. Use the exact router file, not only the folder name:
+The two Codex plugin tags from the original prompt are replaced by these workspace references. Read the root-level entrypoint first, then the canonical router and spreadsheet rule:
 
 ```text
+@ROUTER_START_HERE.md
 @public-equity-investing/skills/public-equity-investing/SKILL.md
 @.cursor/rules/spreadsheet-workbook.mdc
 ```
 
-These are local file references for the current workspace; they are not `plugin://` links. The Public Equity Investing router should select the appropriate valuation module and follow its relative references. If an agent does not support `@` file references, read these exact relative paths as ordinary files instead.
+These are local file references for the current workspace; they are not `plugin://` links. On this machine, the absolute fallback paths are `D:\Repo\investment-analysis-backups\public-equity-investing\skills\public-equity-investing\SKILL.md` and `D:\Repo\investment-analysis-backups\.cursor\rules\spreadsheet-workbook.mdc`. The Public Equity Investing router should select the appropriate valuation module and follow its relative references. If an agent does not support `@` file references, read the exact relative or absolute paths as ordinary files instead.
 
 ```text
-Read AGENTS.md first.
+Read `AGENTS.md` and `ROUTER_START_HERE.md` first.
 
 Use the local Public Equity Investing router referenced above and the skills under:
 public-equity-investing/skills/
@@ -91,6 +92,21 @@ Indicative margin-of-safety entry price = Standalone Base fair value × (1 − s
 Sources and evidence
 
 優先使用 regulatory / exchange filing、audited report、interim filing、company IR / formal guidance、regulator / trade body 及 reputable market sources。不得只靠 search snippets 下結論。所有 material figures、dates、valuation assumptions 及 consequential claims 必須有 source trace。清楚標示 reported、company guidance、consensus、user-provided、analyst estimate、derived、placeholder 及其他 source types。未讀到正文嘅資料標示為 Source found but content not verified。
+
+Search / extraction routing（只適用做財務分析，例如 valuation）
+
+如需要外部 search 或 extraction：
+1. 美國公司 10-K、10-Q、8-K、proxy 及其他 filing：優先用 SEC Edgar MCP。
+2. 普通探索式查詢：先用 SearXNG MCP，以 1–3 個短 query 找候選來源。
+3. 重要、最新或 valuation-critical：先用 SearXNG 找官方候選 URL，再用 Firecrawl MCP 讀正文。
+4. SearXNG 連續兩次無結果、timeout 或結果差：改用較短英文、official-site query 或另一 variant；仍失敗先用 Firecrawl search。
+5. 兩者仍失敗先用內建 web search / browser，並說明不足。
+6. 不可只靠 search snippet 下結論。正文未讀到就標示 `Source found but content not verified`。
+7. 優先順序：regulatory / exchange filing → audited report → interim filing → company IR / formal guidance → regulator / trade body → reputable market source → transcript / media / aggregator。
+8. 非美股先用 company IR 或 exchange official source。
+9. 同一 query / URL 使用 cache；只抽必要頁面。
+
+如果目前使用嘅 agent 沒有 SEC Edgar MCP、SearXNG MCP 或 Firecrawl MCP，必須使用可用嘅最強替代方案、保留 source provenance 並披露限制；不可假裝使用不存在嘅 MCP。
 
 Deliverables
 
