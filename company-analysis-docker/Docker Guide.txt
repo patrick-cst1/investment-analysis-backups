@@ -1,0 +1,40 @@
+Portable MCP Docker package (updated 2026-07-22)
+
+Zip:
+  portable-mcp-stack-searxng-firecrawl-sec-edgar.zip
+
+Includes:
+  SearXNG + router (:8080)
+  Firecrawl (:3002) sized for ~10 concurrent scrape jobs
+  SEC EDGAR MCP with shared client-side throttle (default 6 req/s)
+  Cursor / OpenCode / Codex templates
+  Optional .wslconfig (24GB) for 32GB hosts
+
+New machine:
+
+1. Install Docker Desktop + Node.js (npx)
+2. Unzip the zip
+3. PowerShell in the unzipped folder:
+
+   Set-ExecutionPolicy -Scope Process Bypass
+   .\install.ps1 -EdgarUserAgent "Your Name your.email@example.com" -WriteWslConfig -ConfigureOpenCode -ConfigureCodex
+
+4. If you used -WriteWslConfig:
+   - Quit Docker Desktop
+   - wsl --shutdown
+   - Start Docker Desktop again
+
+5. Restart Cursor / OpenCode / Codex
+
+Daily:
+  .\start.ps1
+  .\status.ps1
+  .\stop.ps1
+
+Requirements:
+  Docker Desktop (WSL2)
+  Ports 8080 / 3002 free
+  First run needs network to pull/build images
+  For full Firecrawl capacity: Docker/WSL RAM >= 22GB
+
+API keys are NOT bundled.
