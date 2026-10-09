@@ -1,7 +1,5 @@
 # Absolute Valuation Prompt
 
-Copy the prompt below into Cursor, Claude Code, ZCode, KiloCode, or another local coding agent after opening this repository as its workspace. Change only `Company` and `Ticker`.
-
 The two Codex plugin tags from the original prompt are replaced by these workspace references. Read the root-level entrypoint first, then the canonical router and spreadsheet rule:
 
 ```text
@@ -20,8 +18,7 @@ public-equity-investing/skills/
 
 Use only Public Equity Investing for this task. Do not use Investment Banking unless I explicitly request M&A, LBO, merger, fairness committee, ECM/DCM, restructuring, board transaction, or deal-advisory work.
 
-Company: [COMPANY NAME]
-Ticker: [TICKER]
+Company/Ticker: [TICKER]
 
 幫我對以上上市公司做一個最新 Absolute Valuation。
 
