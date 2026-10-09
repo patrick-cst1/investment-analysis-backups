@@ -1,0 +1,294 @@
+{
+  "meta": {
+    "company": "Intelligent Monitoring Group Limited",
+    "ticker": "ASX:IMB",
+    "industry": "security monitoring / electronic security services (recurring RMR + installation)",
+    "currency": "AUD",
+    "units": "A$mm except per-share data",
+    "valuation_date": "2026-07-29",
+    "as_of_date": "2026-06-30",
+    "accounting_basis": "AASB / IFRS (Australia)",
+    "valuation_purpose": "public_equity_absolute_valuation",
+    "model_type": "fcff",
+    "current_share_price": 0.615,
+    "language_note": "Final master workbook labels in Cantonese; technical terms retained in English."
+  },
+  "source_basis": [
+    {
+      "id": "src_hist_001",
+      "topic": "historicals",
+      "label": "reported",
+      "source_name": "FY2025 Annual Report / Yahoo Finance XBRL extract (IMB.AX) + company ASX Appendix 4E highlights (26 Aug 2025)",
+      "source_type": "company_filing",
+      "as_of_date": "2025-06-30",
+      "confidence": "high",
+      "notes": "Revenue A$174.878m and Adjusted EBITDA A$38.370m from company ASX release. Statutory EBIT/D&A/capex/cash/debt from Yahoo Finance statement extract of AASB filings. Full PDF body partially blocked by Cloudflare; key figures cross-checked to company release and ASX company page."
+    },
+    {
+      "id": "src_forecast_001",
+      "topic": "forecast",
+      "label": "analyst_estimate",
+      "source_name": "Analyst operating case: FY26 Adj EBITDA guidance A$43-47m (ex-Tyco); Tyco NZ A$78.1m revenue / A$10m EBITDA; ADT UK \u00a3180m deal / PF Adj EBITDA ~A$130m (company/Proactive 2 Jul 2026); organic ~8%",
+      "source_type": "analyst_model",
+      "as_of_date": "2026-07-29",
+      "confidence": "medium",
+      "notes": "Base embeds Tyco NZ (completed May 2026) and most-likely ADT UK completion in H1 CY2027 with integration lag. EBIT margins use cash-operating economics (Adj EBITDA less economic D&A), not distorted statutory EBIT after PPA amortisation."
+    },
+    {
+      "id": "src_wacc_001",
+      "topic": "wacc",
+      "label": "analyst_estimate",
+      "source_name": "AU 10Y 4.95% (Trading Economics 28 Jul 2026); fundamental beta 1.30; ERP 5.0%; size 1.5%; CSP 1.0% integration; pre-tax debt 8.5% unitranche-style",
+      "source_type": "analyst_model",
+      "as_of_date": "2026-07-29",
+      "confidence": "medium",
+      "notes": "Yahoo raw beta ~2.97 rejected as acquisition-volatility distorted. CSP covers residual UK integration/refi risk not already in cash-flow timing."
+    },
+    {
+      "id": "src_terminal_001",
+      "topic": "terminal_value",
+      "label": "analyst_estimate",
+      "source_name": "Perpetual growth 2.5% with 8.0x exit EV/EBITDA cross-check for mature monitoring platforms",
+      "source_type": "analyst_model",
+      "as_of_date": "2026-07-29",
+      "confidence": "medium",
+      "notes": "Terminal growth below long-run nominal GDP/inflation blend; exit multiple below software, consistent with security-services consolidators."
+    },
+    {
+      "id": "src_bridge_001",
+      "topic": "net_debt",
+      "label": "derived",
+      "source_name": "Current yfinance cash/debt (Jul 2026) blended to company-stated post-ADT UK PF leverage ~3.1x on ~A$130m PF EBITDA",
+      "source_type": "analyst_model",
+      "as_of_date": "2026-07-29",
+      "confidence": "medium",
+      "notes": "Base bridge uses deal-complete PF capital structure because Base cash flows include UK. Cash A$27m, gross debt A$430m, leases A$15m. Pre-deal spot ND is lower (~A$63m ex-leases)."
+    },
+    {
+      "id": "src_shares_001",
+      "topic": "share_count",
+      "label": "derived",
+      "source_name": "ASX shares on issue 411,817,621 + estimated ~78m consideration shares for \u00a325m scrip at ~A$0.615",
+      "source_type": "analyst_model",
+      "as_of_date": "2026-07-29",
+      "confidence": "medium",
+      "notes": "ASX company page shares 411.82m (reported). Scrip dilution estimated; final issue price/FX at completion may differ. Diluted Base shares 490m."
+    },
+    {
+      "id": "src_market_001",
+      "topic": "market_data",
+      "label": "web_research",
+      "source_name": "ASX company page IMB last price A$0.615; market cap A$247.09m; shares 411,817,621",
+      "source_type": "exchange",
+      "as_of_date": "2026-07-29",
+      "confidence": "high",
+      "notes": "Prices delayed per ASX; cross-checked Listcorp last trade 27 Jul 2026 A$0.615."
+    },
+    {
+      "id": "src_guidance_001",
+      "topic": "management_guidance",
+      "label": "company_guidance",
+      "source_name": "Q3 FY26 update 24 Apr 2026; H1 FY26 underlying EBITDA A$19.2m; ADT UK ASX/Proactive 2 Jul 2026",
+      "source_type": "company_ir",
+      "as_of_date": "2026-07-02",
+      "confidence": "high",
+      "notes": "FY26 Adj EBITDA guidance A$43-47m before Tyco; Tyco expected settle end May 2026 (later confirmed complete); ADT UK binding, completion expected H1 2027, subject to approvals."
+    }
+  ],
+  "timeline": {
+    "start_year": 2025,
+    "horizon_years": 6,
+    "periodicity": "annual"
+  },
+  "historicals": {
+    "latest_year": 2025,
+    "revenue": 174.878,
+    "ebitda": 25.725,
+    "ebit": 3.277,
+    "cash_taxes": 0.983,
+    "da": 22.448,
+    "capex": 10.233,
+    "change_nwc": 8.868,
+    "net_working_capital": 11.836,
+    "unlevered_fcf": 5.641,
+    "source_id": "src_hist_001"
+  },
+  "forecast": {
+    "cash_flow_basis": "fcff",
+    "mid_year_convention": true,
+    "source_id": "src_forecast_001",
+    "notes": "FCFF DCF for recurring monitoring / security-services consolidator. Revenue steps embed Tyco NZ then ADT UK. EBIT margins reflect cash operating profit (not fully loaded PPA amort). Capex covers equipment/installs; large M&A cash outlays reflected via PF net debt rather than annualised bolt-on capex double count. D&A% set to equipment-like intensity so PP&E roll-forward remains coherent; customer-list PPA amort treated as non-cash already reflected via conservative EBIT vs Adj EBITDA gap."
+  },
+  "wacc": {
+    "risk_free_rate": 0.0495,
+    "beta": 1.3,
+    "equity_risk_premium": 0.05,
+    "size_premium": 0.012,
+    "company_specific_premium": 0.008,
+    "country_risk_premium": 0.0,
+    "pre_tax_cost_of_debt": 0.085,
+    "marginal_tax_rate": 0.3,
+    "target_debt_pct": 0.35,
+    "target_equity_pct": 0.65,
+    "source_id": "src_wacc_001",
+    "preferred_pct": 0.0,
+    "pre_tax_cost_of_preferred": 0.0
+  },
+  "terminal_value": {
+    "method": "exit_multiple",
+    "perpetual_growth_rate": 0.025,
+    "exit_ebitda_multiple": 7.5,
+    "source_id": "src_terminal_001"
+  },
+  "ev_to_equity_bridge": {
+    "cash": 27.0,
+    "debt": 430.0,
+    "leases": 15.0,
+    "minorities": 0.2,
+    "associates": 0.0,
+    "pensions": 1.0,
+    "preferred_stock": 0.0,
+    "non_operating_assets": 0.0,
+    "options": 0.0,
+    "other_debt_like_items": 0.0,
+    "diluted_shares": 490.0,
+    "current_share_price": 0.615,
+    "net_debt_source_id": "src_bridge_001",
+    "share_count_source_id": "src_shares_001"
+  },
+  "scenarios": {
+    "base": {
+      "description": "Standalone Base: Tyco NZ fully in from FY27; ADT UK completes H1 CY2027 with partial FY28 then full run-rate; AU organic ~8% fading to mid-single digits; cash EBIT margins rise toward ~16% as recurring mix and scale improve; PF leverage ~3x managed down via FCF.",
+      "revenue_growth": [
+        0.18,
+        0.45,
+        0.55,
+        0.06,
+        0.045,
+        0.045
+      ],
+      "ebit_margin": [
+        0.135,
+        0.155,
+        0.17,
+        0.175,
+        0.175,
+        0.175
+      ],
+      "tax_rate": 0.3,
+      "da_percent_revenue": 0.045,
+      "capex_percent_revenue": 0.05,
+      "nwc_percent_revenue": [
+        0.06,
+        0.055,
+        0.05,
+        0.05,
+        0.048,
+        0.048
+      ],
+      "terminal_growth_rate": 0.025,
+      "wacc_adjustment": 0.0
+    },
+    "downside": {
+      "description": "Bear: ADT UK still completes (same PF capital structure) but integration disappoints \u2014 weaker UK retention, slower tech overlay, AU organic fades to ~5%, cash EBIT margins stall near 10-11%, higher WACC, lower terminal growth. First break: FCF vs interest/leverage.",
+      "revenue_growth": [
+        0.16,
+        0.38,
+        0.35,
+        0.03,
+        0.025,
+        0.025
+      ],
+      "ebit_margin": [
+        0.11,
+        0.12,
+        0.12,
+        0.125,
+        0.125,
+        0.13
+      ],
+      "tax_rate": 0.3,
+      "da_percent_revenue": 0.05,
+      "capex_percent_revenue": 0.055,
+      "nwc_percent_revenue": [
+        0.065,
+        0.06,
+        0.055,
+        0.055,
+        0.055,
+        0.055
+      ],
+      "terminal_growth_rate": 0.015,
+      "wacc_adjustment": 0.01
+    },
+    "upside": {
+      "description": "Bull: UK completes on time with video/tech overlay synergies; organic accelerates above 8%; margins expand faster on recurring mix; modest WACC relief as leverage falls quicker.",
+      "revenue_growth": [
+        0.2,
+        0.5,
+        0.65,
+        0.08,
+        0.06,
+        0.06
+      ],
+      "ebit_margin": [
+        0.145,
+        0.165,
+        0.185,
+        0.19,
+        0.19,
+        0.19
+      ],
+      "tax_rate": 0.3,
+      "da_percent_revenue": 0.042,
+      "capex_percent_revenue": 0.048,
+      "nwc_percent_revenue": [
+        0.055,
+        0.05,
+        0.045,
+        0.045,
+        0.042,
+        0.042
+      ],
+      "terminal_growth_rate": 0.028,
+      "wacc_adjustment": -0.005
+    }
+  },
+  "sensitivities": {
+    "wacc_delta": [
+      -0.01,
+      -0.005,
+      0.0,
+      0.005,
+      0.01
+    ],
+    "terminal_growth_delta": [
+      -0.01,
+      -0.005,
+      0.0,
+      0.005,
+      0.01
+    ],
+    "exit_multiple_delta": [
+      -2.0,
+      -1.0,
+      0.0,
+      1.0,
+      2.0
+    ],
+    "revenue_growth_delta": [
+      -0.05,
+      -0.025,
+      0.0,
+      0.025,
+      0.05
+    ],
+    "ebit_margin_delta": [
+      -0.03,
+      -0.015,
+      0.0,
+      0.015,
+      0.03
+    ]
+  }
+}

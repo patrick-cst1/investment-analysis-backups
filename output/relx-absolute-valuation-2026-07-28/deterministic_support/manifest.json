@@ -1,0 +1,65 @@
+{
+  "outputs": [
+    {
+      "key": "workbook",
+      "path": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\model.xlsx",
+      "required": true,
+      "written": true,
+      "artifact_role": "primary_human_deliverable",
+      "hidden_unless_requested": false,
+      "description": "Deterministic long-format values workbook."
+    },
+    {
+      "key": "plan",
+      "path": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\plan.json",
+      "required": true,
+      "written": true,
+      "artifact_role": "machine_support",
+      "hidden_unless_requested": true,
+      "description": "Normalized plan actually used by the pipeline."
+    },
+    {
+      "key": "run_log",
+      "path": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\run_log.json",
+      "required": true,
+      "written": true,
+      "artifact_role": "machine_support",
+      "hidden_unless_requested": true,
+      "description": "Status, warnings, hard failures, checks, and handoff payload."
+    },
+    {
+      "key": "support_note",
+      "path": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\support_note.md",
+      "required": true,
+      "written": true,
+      "artifact_role": "narrative_support",
+      "hidden_unless_requested": true,
+      "description": "Markdown support note for review, renderer input, or audit."
+    },
+    {
+      "key": "legacy_report",
+      "path": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\report.md",
+      "required": false,
+      "written": false,
+      "artifact_role": "narrative_support",
+      "hidden_unless_requested": true,
+      "description": "Legacy report.md copy, written only when explicitly requested."
+    },
+    {
+      "key": "manifest",
+      "path": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\manifest.json",
+      "required": true,
+      "written": true,
+      "artifact_role": "machine_support",
+      "hidden_unless_requested": true,
+      "description": "Machine-readable output manifest."
+    }
+  ],
+  "primary_human_deliverable": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\model.xlsx",
+  "support_artifacts": [
+    "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\plan.json",
+    "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\run_log.json",
+    "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\support_note.md",
+    "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\manifest.json"
+  ]
+}

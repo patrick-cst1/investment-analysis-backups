@@ -1,0 +1,25 @@
+SHEETS=19
+估值摘要 Valuation Summary
+反向DCF Reverse DCF
+獨立挑戰 Challenge
+封面 Cover
+行政摘要 Executive Summary
+控制面板 Control Panel
+歷史財務 Historical Financials
+收入構建 Revenue Build
+利潤成本構建 Margin Cost Build
+營運資金 Working Capital
+資本開支同折舊 Capex D&A
+稅務附表 Tax Schedule
+無槓桿自由現金流 Unlevered FCF
+加權平均資本成本 WACC
+終端價值 Terminal Value
+DCF 估值 DCF Valuation
+敏感度 Sensitivities
+檢查 Checks
+來源附註 Source Notes
+FORMULAS=866
+FIRST=估值摘要 Valuation Summary
+B4=£29.12
+B5=£35.21
+CTRL_B12=28.03

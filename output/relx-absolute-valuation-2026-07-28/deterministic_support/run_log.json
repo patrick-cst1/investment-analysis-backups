@@ -1,0 +1,316 @@
+{
+  "status": "completed",
+  "model_status": "screen-grade",
+  "workbook_mode": "deterministic_export",
+  "artifact_level": "deterministic_export",
+  "generated_at": "2026-07-28T14:06:24.079178+00:00",
+  "source_basis": [
+    {
+      "id": "src_hist_001",
+      "topic": "historicals",
+      "label": "reported",
+      "source_name": "RELX Results for the year to 31 December 2025 (RNS / company press release PDF, 12 Feb 2026)",
+      "source_type": "company_filing",
+      "as_of_date": "2025-12-31",
+      "confidence": "high",
+      "notes": "Verified from official results PDF on relx.com. Revenue \u00a39,590m; adjusted operating profit \u00a33,342m; adjusted EBITDA \u00a33,846m; D&A within adjusted \u00a3504m; capex \u00a3525m; adjusted cash-flow WC/other +\u00a318m; adjusted tax rate 22.5%; ROIC 15.4%."
+    },
+    {
+      "id": "src_interim_001",
+      "topic": "historicals",
+      "label": "reported",
+      "source_name": "RELX Results for the six months to 30 June 2026 (SEC Form 6-K EX-99.1, accession 0000929869-26-000054, 23 Jul 2026)",
+      "source_type": "company_filing",
+      "as_of_date": "2026-06-30",
+      "confidence": "high",
+      "notes": "H1 2026: revenue \u00a34,871m underlying +7%; adj. OP \u00a31,727m underlying +9%; margin 35.5%; net debt \u00a38,733m; shares net of treasury/EBT 1,749.8m; H1 buybacks 69.2m shares at avg 2,529p."
+    },
+    {
+      "id": "src_forecast_001",
+      "topic": "forecast",
+      "label": "analyst_estimate",
+      "source_name": "Evidence-weighted operating case from FY2025/H1 2026 company results, segment outlooks, and mix-shift thesis",
+      "source_type": "analyst_model",
+      "as_of_date": "2026-07-28",
+      "confidence": "medium",
+      "notes": "Base fades underlying-like growth from ~6.5% toward mid-single digits; modest margin expansion continues cost-below-revenue discipline already evidenced in H1 2026. Not calibrated to spot price."
+    },
+    {
+      "id": "src_guidance_001",
+      "topic": "management_guidance",
+      "label": "company_guidance",
+      "source_name": "RELX FY2025 and H1 2026 outlook statements",
+      "source_type": "company_ir",
+      "as_of_date": "2026-07-23",
+      "confidence": "high",
+      "notes": "Company reaffirmed outlook for another year of strong underlying revenue and adjusted operating profit growth, and strong adjusted EPS growth at constant currency. No numeric guidance ranges disclosed."
+    },
+    {
+      "id": "src_wacc_001",
+      "topic": "wacc",
+      "label": "analyst_estimate",
+      "source_name": "UK 10Y gilt (Trading Economics 4.97% on 28 Jul 2026) + CAPM build; cost of debt anchored to recent USD issuance / H1 average interest context",
+      "source_type": "market_data",
+      "as_of_date": "2026-07-28",
+      "confidence": "medium",
+      "notes": "Rf 4.97%; levered beta 0.80 (analyst estimate for mature analytics/data compounder); ERP 4.75%; pretax Kd 4.80%; tax 22.5%; target D/V 16%. No company-specific premium in Base (risks reflected in cash-flow scenarios)."
+    },
+    {
+      "id": "src_terminal_001",
+      "topic": "terminal_value",
+      "label": "analyst_estimate",
+      "source_name": "Perpetual-growth TV with exit EBITDA multiple cross-check",
+      "source_type": "analyst_model",
+      "as_of_date": "2026-07-28",
+      "confidence": "medium",
+      "notes": "Base g=2.5% below WACC and below long-run nominal developed-market GDP ceiling; exit multiple ~14.5x used as cross-check only."
+    },
+    {
+      "id": "src_bridge_001",
+      "topic": "net_debt",
+      "label": "reported",
+      "source_name": "RELX H1 2026 interim net debt bridge and debt composition (30 Jun 2026), plus post-balance-sheet buybacks disclosed to 22 Jul 2026",
+      "source_type": "company_filing",
+      "as_of_date": "2026-06-30",
+      "confidence": "high",
+      "notes": "Cash \u00a3220m; bank/bond borrowings \u00a38,787m; leases \u00a3119m; hedge derivative net liability ~\u00a347m. Headline net debt \u00a38,733m. Further ~\u00a3100m buybacks after 1 Jul (4.1m shares by 22 Jul) increase effective net debt for equity bridge; model uses H1 components and current share count."
+    },
+    {
+      "id": "src_shares_001",
+      "topic": "share_count",
+      "label": "reported",
+      "source_name": "RELX H1 2026 share count disclosure",
+      "source_type": "company_filing",
+      "as_of_date": "2026-07-22",
+      "confidence": "high",
+      "notes": "1,749.8m shares net of treasury/EBT at 30 Jun 2026; further 4.1m repurchased by 22 Jul 2026 \u2192 1,745.7m. Dilution from options not fully re-underwritten; FY2025 diluted vs basic was ~0.5% \u2014 immaterial vs other uncertainties."
+    },
+    {
+      "id": "src_price_001",
+      "topic": "market_data",
+      "label": "web_research",
+      "source_name": "Yahoo Finance chart API REL.L regularMarketPrice",
+      "source_type": "market_data",
+      "as_of_date": "2026-07-28",
+      "confidence": "high",
+      "notes": "2,803 GBp (\u00a328.03) as of 2026-07-28 13:50 UTC. Used for reverse DCF and Cover comparison only; not used to set Standalone Base fair value."
+    },
+    {
+      "id": "src_ar_overview_001",
+      "topic": "historicals",
+      "label": "reported",
+      "source_name": "RELX Annual Report 2025 Overview PDF (company IR)",
+      "source_type": "company_filing",
+      "as_of_date": "2025-12-31",
+      "confidence": "high",
+      "notes": "Segment mix: Risk 36%, STM 28%, Legal 19%, Exhibitions 13% (plus print residual). Capex ~5% of revenue; electronic 84% of revenue; subscription 54%."
+    }
+  ],
+  "hard_failures": [],
+  "warnings": [
+    "Terminal value is 77.6% of enterprise value; senior review should pressure-test terminal assumptions.",
+    "Material valuation inputs rely on analyst estimates/placeholders: forecast, terminal_value, wacc"
+  ],
+  "assumptions": {
+    "company": "RELX PLC",
+    "model_type": "fcff",
+    "valuation_date": "2026-07-28",
+    "horizon_years": 5,
+    "terminal_method": "perpetual_growth",
+    "cash_flow_basis": "fcff"
+  },
+  "checks": {
+    "hard_failures": [],
+    "warnings": [
+      "Terminal value is 77.6% of enterprise value; senior review should pressure-test terminal assumptions.",
+      "Material valuation inputs rely on analyst estimates/placeholders: forecast, terminal_value, wacc"
+    ],
+    "informational": [],
+    "sensitivity_directionality": {
+      "passed": true,
+      "details": [
+        {
+          "check": "WACC / Terminal Growth x direction",
+          "passed": true,
+          "detail": "value at high axis 23.87 vs low axis 36.74"
+        },
+        {
+          "check": "WACC / Terminal Growth y direction",
+          "passed": true,
+          "detail": "value at high axis 35.34 vs low axis 24.83"
+        },
+        {
+          "check": "WACC / Exit Multiple x direction",
+          "passed": true,
+          "detail": "value at high axis 31.07 vs low axis 34.18"
+        },
+        {
+          "check": "WACC / Exit Multiple y direction",
+          "passed": true,
+          "detail": "value at high axis 36.70 vs low axis 28.48"
+        },
+        {
+          "check": "Revenue Growth / EBIT Margin x direction",
+          "passed": true,
+          "detail": "value at high axis 32.51 vs low axis 25.99"
+        },
+        {
+          "check": "Revenue Growth / EBIT Margin y direction",
+          "passed": true,
+          "detail": "value at high axis 31.89 vs low axis 26.36"
+        }
+      ]
+    },
+    "base_tv_percent_ev": 0.7760652112489483,
+    "base_discount_rate": 0.07962,
+    "base_enterprise_value": 59262.29151174499,
+    "base_equity_value": 50843.29151174499,
+    "base_value_per_share": 29.12487340994729
+  },
+  "outputs": {
+    "workbook": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\model.xlsx",
+    "plan": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\plan.json",
+    "run_log": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\run_log.json",
+    "support_note": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\support_note.md",
+    "legacy_report": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\report.md",
+    "manifest": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\manifest.json"
+  },
+  "output_manifest": [
+    {
+      "key": "workbook",
+      "path": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\model.xlsx",
+      "required": true,
+      "written": true,
+      "artifact_role": "primary_human_deliverable",
+      "hidden_unless_requested": false,
+      "description": "Deterministic long-format values workbook."
+    },
+    {
+      "key": "plan",
+      "path": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\plan.json",
+      "required": true,
+      "written": true,
+      "artifact_role": "machine_support",
+      "hidden_unless_requested": true,
+      "description": "Normalized plan actually used by the pipeline."
+    },
+    {
+      "key": "run_log",
+      "path": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\run_log.json",
+      "required": true,
+      "written": true,
+      "artifact_role": "machine_support",
+      "hidden_unless_requested": true,
+      "description": "Status, warnings, hard failures, checks, and handoff payload."
+    },
+    {
+      "key": "support_note",
+      "path": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\support_note.md",
+      "required": true,
+      "written": true,
+      "artifact_role": "narrative_support",
+      "hidden_unless_requested": true,
+      "description": "Markdown support note for review, renderer input, or audit."
+    },
+    {
+      "key": "legacy_report",
+      "path": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\report.md",
+      "required": false,
+      "written": false,
+      "artifact_role": "narrative_support",
+      "hidden_unless_requested": true,
+      "description": "Legacy report.md copy, written only when explicitly requested."
+    },
+    {
+      "key": "manifest",
+      "path": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\manifest.json",
+      "required": true,
+      "written": true,
+      "artifact_role": "machine_support",
+      "hidden_unless_requested": true,
+      "description": "Machine-readable output manifest."
+    }
+  ],
+  "p0_handoff": {
+    "selected_valuation_range": {
+      "low_value_per_share": 14.69329343224455,
+      "high_value_per_share": 35.20722976571658,
+      "basis": "downside/base/upside scenario range"
+    },
+    "scenarios": {
+      "base": {
+        "enterprise_value": 59262.29151174499,
+        "equity_value": 50843.29151174499,
+        "value_per_share": 29.12487340994729,
+        "discount_rate": 0.07962,
+        "terminal_value": 67457.658515912,
+        "terminal_method": "perpetual_growth",
+        "tv_percent_ev": 0.7760652112489483
+      },
+      "downside": {
+        "enterprise_value": 34069.08234466931,
+        "equity_value": 25650.08234466931,
+        "value_per_share": 14.69329343224455,
+        "discount_rate": 0.08712,
+        "terminal_value": 36086.65462180344,
+        "terminal_method": "perpetual_growth",
+        "tv_percent_ev": 0.697587610915978
+      },
+      "upside": {
+        "enterprise_value": 69880.26100201144,
+        "equity_value": 61461.26100201144,
+        "value_per_share": 35.20722976571658,
+        "discount_rate": 0.07962,
+        "terminal_value": 81238.88294316073,
+        "terminal_method": "perpetual_growth",
+        "tv_percent_ev": 0.7926013693349164
+      }
+    },
+    "wacc_and_terminal_assumptions": {
+      "base_discount_rate": 0.07962,
+      "base_wacc": 0.07962,
+      "base_cost_of_equity": 0.0877,
+      "terminal_method": "perpetual_growth",
+      "terminal_growth_rate": 0.025,
+      "exit_ebitda_multiple": 14.5
+    },
+    "key_value_drivers": [
+      {
+        "driver": "WACC / Terminal Growth",
+        "value_per_share_range": 26.081629122277313,
+        "low": 20.844799025384063,
+        "high": 46.926428147661376
+      },
+      {
+        "driver": "Revenue Growth / EBIT Margin",
+        "value_per_share_range": 12.062956947363954,
+        "low": 23.458598215861162,
+        "high": 35.521555163225116
+      },
+      {
+        "driver": "WACC / Exit Multiple",
+        "value_per_share_range": 11.343483081282201,
+        "low": 27.147407717846285,
+        "high": 38.490890799128486
+      }
+    ],
+    "major_caveats": [
+      "Terminal value is 77.6% of enterprise value; senior review should pressure-test terminal assumptions.",
+      "Material valuation inputs rely on analyst estimates/placeholders: forecast, terminal_value, wacc"
+    ],
+    "model_status": "screen-grade",
+    "paths": {
+      "workbook": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\model.xlsx",
+      "plan": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\plan.json",
+      "run_log": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\run_log.json",
+      "support_note": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\support_note.md"
+    }
+  },
+  "primary_human_deliverable": "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\model.xlsx",
+  "support_artifacts": [
+    "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\plan.json",
+    "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\run_log.json",
+    "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\support_note.md",
+    "D:\\Repo\\investment-analysis-backups\\output\\relx-absolute-valuation-2026-07-28\\deterministic_support\\manifest.json"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "ticker": "BESI",
+  "valuation_date": "2026-07-31",
+  "current_price": 197.5,
+  "bear": 57.09,
+  "base": 118.22,
+  "bull": 147.91,
+  "thesis_fail": 30.1,
+  "mos_pct": 0.32,
+  "mos_entry": 80.39,
+  "wacc_base": 0.08648,
+  "reverse_dcf": {
+    "market_price": 197.5,
+    "market_equity": 15983.735435,
+    "market_ev": 15832.654435000002,
+    "base_ev": 9416.252314112746,
+    "base_ps": 118.21694229245524,
+    "implied_terminal_g_holding_base_ops": 0.05316009521484374,
+    "implied_terminal_ebit_margin_at_base_g": 0.7,
+    "upside_vs_base": -0.4014332035825051
+  },
+  "status": "senior-review-ready",
+  "workbook": "D:\\Repo\\investment-analysis-backups\\output\\BESI_absolute_valuation_20260731\\BESI_Absolute_Valuation_Master.xlsx"
+}

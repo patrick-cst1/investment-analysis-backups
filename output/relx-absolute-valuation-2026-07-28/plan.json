@@ -1,0 +1,229 @@
+{
+  "meta": {
+    "company": "RELX PLC",
+    "ticker": "REL / RELX",
+    "industry": "information-based analytics and decision tools / professional data & software",
+    "currency": "GBP",
+    "units": "£mm except per-share data (GBP)",
+    "valuation_date": "2026-07-28",
+    "as_of_date": "2026-06-30",
+    "accounting_basis": "IFRS (UK-adopted) with adjusted operating profit as primary FCFF EBIT proxy",
+    "valuation_purpose": "public_equity_absolute_valuation",
+    "model_type": "fcff",
+    "current_share_price": 28.03
+  },
+  "market": {
+    "current_share_price": 28.03,
+    "price_currency": "GBP",
+    "price_as_of": "2026-07-28T13:50:00Z",
+    "price_source_id": "src_price_001"
+  },
+  "source_basis": [
+    {
+      "id": "src_hist_001",
+      "topic": "historicals",
+      "label": "reported",
+      "source_name": "RELX Results for the year to 31 December 2025 (RNS / company press release PDF, 12 Feb 2026)",
+      "source_type": "company_filing",
+      "as_of_date": "2025-12-31",
+      "confidence": "high",
+      "notes": "Verified from official results PDF on relx.com. Revenue £9,590m; adjusted operating profit £3,342m; adjusted EBITDA £3,846m; D&A within adjusted £504m; capex £525m; adjusted cash-flow WC/other +£18m; adjusted tax rate 22.5%; ROIC 15.4%."
+    },
+    {
+      "id": "src_interim_001",
+      "topic": "historicals",
+      "label": "reported",
+      "source_name": "RELX Results for the six months to 30 June 2026 (SEC Form 6-K EX-99.1, accession 0000929869-26-000054, 23 Jul 2026)",
+      "source_type": "company_filing",
+      "as_of_date": "2026-06-30",
+      "confidence": "high",
+      "notes": "H1 2026: revenue £4,871m underlying +7%; adj. OP £1,727m underlying +9%; margin 35.5%; net debt £8,733m; shares net of treasury/EBT 1,749.8m; H1 buybacks 69.2m shares at avg 2,529p."
+    },
+    {
+      "id": "src_forecast_001",
+      "topic": "forecast",
+      "label": "analyst_estimate",
+      "source_name": "Evidence-weighted operating case from FY2025/H1 2026 company results, segment outlooks, and mix-shift thesis",
+      "source_type": "analyst_model",
+      "as_of_date": "2026-07-28",
+      "confidence": "medium",
+      "notes": "Base fades underlying-like growth from ~6.5% toward mid-single digits; modest margin expansion continues cost-below-revenue discipline already evidenced in H1 2026. Not calibrated to spot price."
+    },
+    {
+      "id": "src_guidance_001",
+      "topic": "management_guidance",
+      "label": "company_guidance",
+      "source_name": "RELX FY2025 and H1 2026 outlook statements",
+      "source_type": "company_ir",
+      "as_of_date": "2026-07-23",
+      "confidence": "high",
+      "notes": "Company reaffirmed outlook for another year of strong underlying revenue and adjusted operating profit growth, and strong adjusted EPS growth at constant currency. No numeric guidance ranges disclosed."
+    },
+    {
+      "id": "src_wacc_001",
+      "topic": "wacc",
+      "label": "analyst_estimate",
+      "source_name": "UK 10Y gilt (Trading Economics 4.97% on 28 Jul 2026) + CAPM build; cost of debt anchored to recent USD issuance / H1 average interest context",
+      "source_type": "market_data",
+      "as_of_date": "2026-07-28",
+      "confidence": "medium",
+      "notes": "Rf 4.97%; levered beta 0.80 (analyst estimate for mature analytics/data compounder); ERP 4.75%; pretax Kd 4.80%; tax 22.5%; target D/V 16%. No company-specific premium in Base (risks reflected in cash-flow scenarios)."
+    },
+    {
+      "id": "src_terminal_001",
+      "topic": "terminal_value",
+      "label": "analyst_estimate",
+      "source_name": "Perpetual-growth TV with exit EBITDA multiple cross-check",
+      "source_type": "analyst_model",
+      "as_of_date": "2026-07-28",
+      "confidence": "medium",
+      "notes": "Base g=2.5% below WACC and below long-run nominal developed-market GDP ceiling; exit multiple ~14.5x used as cross-check only."
+    },
+    {
+      "id": "src_bridge_001",
+      "topic": "net_debt",
+      "label": "reported",
+      "source_name": "RELX H1 2026 interim net debt bridge and debt composition (30 Jun 2026), plus post-balance-sheet buybacks disclosed to 22 Jul 2026",
+      "source_type": "company_filing",
+      "as_of_date": "2026-06-30",
+      "confidence": "high",
+      "notes": "Cash £220m; bank/bond borrowings £8,787m; leases £119m; hedge derivative net liability ~£47m. Headline net debt £8,733m. Further ~£100m buybacks after 1 Jul (4.1m shares by 22 Jul) increase effective net debt for equity bridge; model uses H1 components and current share count."
+    },
+    {
+      "id": "src_shares_001",
+      "topic": "share_count",
+      "label": "reported",
+      "source_name": "RELX H1 2026 share count disclosure",
+      "source_type": "company_filing",
+      "as_of_date": "2026-07-22",
+      "confidence": "high",
+      "notes": "1,749.8m shares net of treasury/EBT at 30 Jun 2026; further 4.1m repurchased by 22 Jul 2026 → 1,745.7m. Dilution from options not fully re-underwritten; FY2025 diluted vs basic was ~0.5% — immaterial vs other uncertainties."
+    },
+    {
+      "id": "src_price_001",
+      "topic": "market_data",
+      "label": "web_research",
+      "source_name": "Yahoo Finance chart API REL.L regularMarketPrice",
+      "source_type": "market_data",
+      "as_of_date": "2026-07-28",
+      "confidence": "high",
+      "notes": "2,803 GBp (£28.03) as of 2026-07-28 13:50 UTC. Used for reverse DCF and Cover comparison only; not used to set Standalone Base fair value."
+    },
+    {
+      "id": "src_ar_overview_001",
+      "topic": "historicals",
+      "label": "reported",
+      "source_name": "RELX Annual Report 2025 Overview PDF (company IR)",
+      "source_type": "company_filing",
+      "as_of_date": "2025-12-31",
+      "confidence": "high",
+      "notes": "Segment mix: Risk 36%, STM 28%, Legal 19%, Exhibitions 13% (plus print residual). Capex ~5% of revenue; electronic 84% of revenue; subscription 54%."
+    }
+  ],
+  "timeline": {
+    "start_year": 2025,
+    "horizon_years": 5,
+    "periodicity": "annual"
+  },
+  "historicals": {
+    "latest_year": 2025,
+    "revenue": 9590.0,
+    "ebitda": 3846.0,
+    "ebit": 3342.0,
+    "cash_taxes": 752.0,
+    "da": 504.0,
+    "capex": 525.0,
+    "change_nwc": -18.0,
+    "net_working_capital": -1593.0,
+    "unlevered_fcf": 2587.0,
+    "ppe": 72.0,
+    "source_id": "src_hist_001"
+  },
+  "forecast": {
+    "cash_flow_basis": "fcff",
+    "mid_year_convention": true,
+    "source_id": "src_forecast_001",
+    "notes": "FCFF built from adjusted operating profit as EBIT proxy (excludes acquired intangible amortisation). Capex includes capitalised development. Lease liabilities sit in EV-equity bridge rather than FCFF lease principal. NWC intensity reflects structural deferred revenue / negative working capital."
+  },
+  "wacc": {
+    "risk_free_rate": 0.0497,
+    "beta": 0.8,
+    "equity_risk_premium": 0.0475,
+    "size_premium": 0.0,
+    "company_specific_premium": 0.0,
+    "country_risk_premium": 0.0,
+    "pre_tax_cost_of_debt": 0.048,
+    "marginal_tax_rate": 0.225,
+    "target_debt_pct": 0.16,
+    "target_equity_pct": 0.84,
+    "source_id": "src_wacc_001",
+    "preferred_pct": 0.0,
+    "pre_tax_cost_of_preferred": 0.0
+  },
+  "terminal_value": {
+    "method": "perpetual_growth",
+    "perpetual_growth_rate": 0.025,
+    "exit_ebitda_multiple": 14.5,
+    "source_id": "src_terminal_001"
+  },
+  "ev_to_equity_bridge": {
+    "cash": 220.0,
+    "debt": 8787.0,
+    "leases": 119.0,
+    "minorities": 24.0,
+    "associates": 164.0,
+    "pensions": 0.0,
+    "preferred_stock": 0.0,
+    "non_operating_assets": 174.0,
+    "options": 0.0,
+    "other_debt_like_items": 47.0,
+    "diluted_shares": 1745.7,
+    "net_debt_source_id": "src_bridge_001",
+    "share_count_source_id": "src_shares_001"
+  },
+  "scenarios": {
+    "base": {
+      "description": "Standalone Base: analytics/decision-tools mix shift continues; mid-single-digit organic growth fade from ~6.5%; modest margin expansion from cost growth below revenue; reinvestment stays near historical capex intensity; no extra WACC haircut.",
+      "revenue_growth": [0.065, 0.06, 0.055, 0.05, 0.045],
+      "ebit_margin": [0.355, 0.358, 0.362, 0.365, 0.368],
+      "tax_rate": 0.225,
+      "da_percent_revenue": 0.052,
+      "capex_percent_revenue": 0.055,
+      "nwc_percent_revenue": [-0.16, -0.158, -0.156, -0.154, -0.152],
+      "terminal_growth_rate": 0.025,
+      "exit_ebitda_multiple": 14.5,
+      "wacc_adjustment": 0.0
+    },
+    "downside": {
+      "description": "Bear: AI substitution / Open Access / pricing pressure slow organic growth into low-single digits and compress margins; higher competitive reinvestment; modest WACC uplift for unresolved disruption risk not fully in cash flows.",
+      "revenue_growth": [0.03, 0.025, 0.02, 0.02, 0.02],
+      "ebit_margin": [0.34, 0.335, 0.33, 0.325, 0.32],
+      "tax_rate": 0.225,
+      "da_percent_revenue": 0.053,
+      "capex_percent_revenue": 0.06,
+      "nwc_percent_revenue": [-0.15, -0.145, -0.14, -0.135, -0.13],
+      "terminal_growth_rate": 0.015,
+      "exit_ebitda_multiple": 11.5,
+      "wacc_adjustment": 0.0075
+    },
+    "upside": {
+      "description": "Bull: Legal/Risk AI attach and STM analytics accelerate growth durability; operating leverage continues without stacking a lower discount rate; terminal growth only modestly higher.",
+      "revenue_growth": [0.08, 0.075, 0.07, 0.065, 0.06],
+      "ebit_margin": [0.36, 0.368, 0.375, 0.38, 0.385],
+      "tax_rate": 0.225,
+      "da_percent_revenue": 0.051,
+      "capex_percent_revenue": 0.053,
+      "nwc_percent_revenue": [-0.162, -0.162, -0.16, -0.158, -0.156],
+      "terminal_growth_rate": 0.028,
+      "exit_ebitda_multiple": 16.5,
+      "wacc_adjustment": 0.0
+    }
+  },
+  "sensitivities": {
+    "wacc_delta": [-0.01, -0.005, 0.0, 0.005, 0.01],
+    "terminal_growth_delta": [-0.01, -0.005, 0.0, 0.005, 0.01],
+    "exit_multiple_delta": [-2.0, -1.0, 0.0, 1.0, 2.0],
+    "revenue_growth_delta": [-0.02, -0.01, 0.0, 0.01, 0.02],
+    "ebit_margin_delta": [-0.03, -0.015, 0.0, 0.015, 0.03]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "spot": 28.03,
+  "base_vps": 30.153604451341156,
+  "bear_vps": 15.273942043566931,
+  "bull_vps": 36.44612483694232,
+  "thesis_fail_vps": 8.052410384058106,
+  "wacc": 0.07962,
+  "tv_pct_base": 0.782651630954321,
+  "reverse_const_growth": 0.0416901935555104,
+  "reverse_terminal_g": 0.020657282730025144,
+  "reverse_margin_delta": -0.022398096462805522,
+  "mos_pct": 0.18,
+  "mos_entry": 24.72595565009975,
+  "upside_to_base": 0.07576184271641662,
+  "downside_to_bear": -0.4550859064014652
+}
